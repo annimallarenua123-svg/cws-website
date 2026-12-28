@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charan Web Studio (CWS) | Website Development in Nalgonda, Telangana</title>
+<meta name="description" content="Charan Web Studio designs and builds fast, mobile-friendly websites for businesses in Nalgonda, Telangana. Enquire on WhatsApp.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d4af37;--light:#ffe9a3;--text:#f4efe2;--muted:#b3ab97;--line:#d4af3740;--panel:#0d0b06;--grad:linear-gradient(110deg,#9c7420,#ffe9a3 45%,#d4af37 70%,#8a6418)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:#000;color:var(--text);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--light);outline-offset:3px}
+.skip{position:absolute;top:-60px;left:10px;background:var(--gold);color:#000;padding:8px;z-index:30}
+.skip:focus{top:10px}
+header{position:sticky;top:0;z-index:20;background:#000e;border-bottom:1px solid var(--line)}
+.wrap{width:min(1080px,100% - 36px);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.logo{font:800 1.5rem "Playfair Display",Georgia,serif;color:var(--gold)}
+#menu{background:none;border:1px solid var(--line);color:var(--light);padding:8px 14px;border-radius:30px;font:inherit}
+#links{list-style:none;position:absolute;left:0;right:0;top:64px;background:#000;padding:8px 18px 18px;border-bottom:1px solid var(--line)}
+.js #links{display:none}
+.js #links.open{display:block}
+#links a{display:block;padding:10px 0}
+#links a:hover{color:var(--light)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15}
+h1{font-size:clamp(2.4rem,11vw,5.2rem);background:var(--grad);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s ease-in-out infinite alternate}
+h2{font-size:clamp(1.8rem,7vw,2.8rem);color:var(--light);margin-bottom:22px}
+h3{font-size:1.15rem;margin-bottom:6px;color:var(--gold)}
+p{color:var(--muted);max-width:62ch}
+section{padding:72px 0;position:relative}
+.hero{min-height:88vh;display:flex;align-items:center;text-align:center;overflow:hidden}
+.hero p{margin:18px auto 28px}
+.hero .wrap{position:relative;z-index:1}
+.floor{position:absolute;bottom:0;left:-50%;width:200%;height:48%;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;transform:perspective(320px) rotateX(58deg);transform-origin:bottom;-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000);animation:move 4s linear infinite}
+.ring{position:absolute;width:min(620px,120vw);aspect-ratio:1;border-radius:50%;border:1px solid var(--line);border-top-color:var(--light);left:50%;top:45%;translate:-50% -50%;box-shadow:0 0 80px #d4af3718,inset 0 0 80px #d4af3718;animation:spin 16s linear infinite}
+.btn{display:inline-block;padding:13px 24px;margin:5px;border-radius:40px;border:1px solid var(--gold);font:600 1rem Manrope,sans-serif;cursor:pointer;background:transparent;color:var(--light);transition:.3s}
+.gold{background:var(--grad);color:#000}
+.btn:hover{box-shadow:0 0 28px #d4af3799;transform:translateY(-3px)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.3s}
+.card:hover{border-color:var(--gold);box-shadow:0 0 30px #d4af3733;transform:translateY(-5px)}
+.shot{height:150px;border-radius:10px;margin-bottom:16px;border:1px solid var(--line);display:grid;place-content:center;text-align:center;font:700 1.3rem "Playfair Display",Georgia,serif;color:var(--light);background:radial-gradient(circle at 80% 10%,#d4af3766,#000 65%)}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--light);border-radius:20px;padding:1px 10px;font-size:.8rem;margin-bottom:8px}
+ol{list-style:none;counter-reset:s;border-left:1px solid var(--gold);margin-left:18px}
+ol li{counter-increment:s;position:relative;padding:0 0 28px 36px}
+ol li::before{content:counter(s);position:absolute;left:-18px;width:36px;height:36px;border-radius:50%;background:var(--grad);color:#000;display:grid;place-items:center;font-weight:600}
+form{display:grid;gap:12px;max-width:560px;margin-top:22px}
+label{display:grid;gap:4px}
+input,select,textarea{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit}
+#status{color:var(--light);min-height:1.6em}
+footer{border-top:1px solid var(--line);padding:30px 0 100px;text-align:center}
+footer p{margin:auto}
+.wa{position:fixed;right:16px;bottom:16px;z-index:15;margin:0;background:var(--grad);color:#000;box-shadow:0 0 24px #d4af3788}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.js .reveal.show{opacity:1;transform:none}
+@keyframes shine{to{background-position:100%}}
+@keyframes move{to{background-position:0 48px,0 0}}
+@keyframes spin{to{rotate:360deg}}
+@media(min-width:860px){#menu{display:none}#links,.js #links{display:flex;gap:22px;position:static;padding:0;border:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+/* 3D effects */
+.hero{perspective:900px}
+.gyro{position:absolute;width:min(520px,90vw);aspect-ratio:1;left:50%;top:45%;translate:-50% -50%;transform-style:preserve-3d;animation:gyro 24s linear infinite;pointer-events:none}
+.gyro i{position:absolute;inset:0;border-radius:50%;border:2px solid #d4af3755;border-top-color:var(--light);box-shadow:0 0 40px #d4af3730,inset 0 0 40px #d4af3730}
+.gyro i:nth-child(1){animation:rx 11s linear infinite}
+.gyro i:nth-child(2){inset:10%;animation:ry 8s linear infinite}
+.gyro i:nth-child(3){inset:20%;animation:rxy 9s linear infinite}
+@keyframes gyro{to{transform:rotateY(360deg)}}
+@keyframes rx{to{transform:rotateX(360deg)}}
+@keyframes ry{to{transform:rotateY(360deg)}}
+@keyframes rxy{to{transform:rotate3d(1,1,0,360deg)}}
+.js .reveal{transform:perspective(900px) rotateX(14deg) translateY(40px);transform-origin:top}
+.js .reveal.show{transform:none}
+.card{transform-style:preserve-3d}
+.card>*{transform:translateZ(22px)}
+@media(prefers-reduced-motion:reduce){.gyro{transform:rotateX(60deg)!important}.card>*{transform:none}}
+/* Top tabs and side menu */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:0 18px 10px}
+.tabs a{flex:none;border:1px solid var(--line);border-radius:30px;padding:6px 16px;color:var(--light)}
+.tabs a.active,.tabs a:hover{background:var(--grad);color:#000}
+summary{cursor:pointer;padding:12px 0;color:var(--gold)}
+details a{margin-left:12px;padding-left:14px!important;border-left:1px solid var(--line)}
+@media(max-width:859px){
+html{scroll-padding-top:118px}
+#links,.js #links{display:block;position:fixed;top:64px;right:0;left:auto;width:min(300px,85vw);height:calc(100vh - 64px);height:calc(100dvh - 64px);overflow-y:auto;background:linear-gradient(160deg,#1a1406,#000 60%);border-left:1px solid var(--gold);box-shadow:-20px 0 50px #d4af3733;z-index:25}
+.js #links{visibility:hidden;transform:translateX(105%);transition:transform .35s,visibility .35s}
+.js #links.open{visibility:visible;transform:none}
+}
+@media(min-width:860px){.tabs,#links .folder{display:none}}
+.post{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;min-width:0;overflow-wrap:anywhere}
+.post img{width:100%;border-radius:10px;display:block;margin-bottom:10px}
+.post form{margin-top:12px}
+.item{border-top:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}
+/* 3D cube and photos */
+.cube{width:70px;height:70px;margin:0 auto 34px;position:relative;transform-style:preserve-3d;animation:cube 10s linear infinite}
+.cube b{position:absolute;inset:0;display:grid;place-items:center;font:800 2rem "Playfair Display",Georgia,serif;color:var(--light);border:1px solid var(--gold);background:#d4af3722;transform:rotateY(var(--a)) translateZ(35px)}
+.cube b:nth-child(1){--a:0deg}.cube b:nth-child(2){--a:90deg}.cube b:nth-child(3){--a:180deg}.cube b:nth-child(4){--a:270deg}
+@keyframes cube{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.slot{display:block;width:100%;max-width:560px;border-radius:18px;border:1px solid var(--gold);margin-bottom:18px}
+.slot[hidden]{display:none}
+.shot{background-size:cover!important;background-position:center!important;text-shadow:0 2px 8px #000}
+/* New look */
+body{background:radial-gradient(circle at 100% 20%,#2a1f05,transparent 35%),radial-gradient(circle at 0 65%,#211803,transparent 35%),#000}
+.badge{display:inline-block;margin-bottom:18px;padding:6px 16px;border:1px solid var(--gold);border-radius:30px;color:var(--light);font-size:.85rem;background:#d4af3718}
+h1{font-size:clamp(2.8rem,13vw,6rem)}
+h2{text-align:center}
+h2::after{content:"◆";display:block;font-size:.9rem;color:var(--gold);margin-top:8px;text-shadow:-42px 0 0 #d4af3766,42px 0 0 #d4af3766}
+#about .wrap{text-align:center}
+#about p,#about img{margin-left:auto;margin-right:auto}
+.card,.post{position:relative;overflow:hidden;background:linear-gradient(150deg,#1c1607,#070604 55%);border-radius:26px 6px}
+.card::before,.post::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
+#services .grid{counter-reset:n}
+#services .card::after{counter-increment:n;content:"0" counter(n);position:absolute;right:16px;top:8px;font:italic 700 2.2rem "Playfair Display",Georgia,serif;color:#d4af3730}
+.btn{letter-spacing:.03em}
+.gold,.wa{background-size:200%;animation:shine 3s ease-in-out infinite alternate}
+.marquee{overflow:hidden;background:var(--grad);color:#000;padding:12px 0;font-weight:600;white-space:nowrap}
+.marquee div{display:flex;width:max-content;animation:slide 30s linear infinite}
+.marquee span::after{content:"✦";margin:0 22px}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* Service details */
+#services .card{cursor:pointer}
+.more{margin-top:12px;background:none;border:0;color:var(--light);font:600 .95rem Manrope,sans-serif;cursor:pointer}
+dialog{margin:auto;width:min(480px,100% - 28px);max-height:85vh;padding:26px;background:#0d0b06;color:var(--text);border:1px solid var(--gold);border-radius:24px 6px;box-shadow:0 0 50px #d4af3755}
+dialog::backdrop{background:#000c}
+dialog ul{margin:14px 0 18px 20px;color:var(--muted)}
+/* Phone layout fixes */
+html,body{overflow-x:clip}
+.js .reveal{transform:translateY(40px)}
+.js .reveal.show{transform:none}
+.gyro{opacity:.55}
+.cube b{backface-visibility:hidden}
+/* 2027 futuristic 3D */
+#globe{position:absolute;inset:0;width:100%;height:100%;opacity:.7}
+.orbit{height:230px;perspective:800px;display:grid;place-items:center;overflow:hidden}
+.orbit div{width:120px;height:70px;position:relative;transform-style:preserve-3d;animation:orbit 18s linear infinite}
+.orbit span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;border:1px solid var(--gold);border-radius:14px;background:#140f03e6;color:var(--light);font-weight:600;box-shadow:0 0 24px #d4af3755;transform:rotateY(calc(var(--i) * 60deg)) translateZ(135px)}
+@keyframes orbit{from{transform:rotateX(-12deg) rotateY(0)}to{transform:rotateX(-12deg) rotateY(360deg)}}
+</style>
+</head>
+<body>
+<script>document.body.classList.add('js')</script>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#home" aria-label="Charan Web Studio home">CWS</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<ul id="links">
+<li><a href="#home">🏠 Home</a></li><li><a href="#about">✨ About</a></li><li><a href="#services">🛠️ Services</a></li><li><a href="#portfolio">🖼️ Demos</a></li><li><a href="#feed">📸 Posts</a></li>
+<li><a href="#reviews">💬 Reviews</a></li>
+<li><a href="#process">🔄 Process</a></li><li><a href="#why">⭐ Why us</a></li><li><a href="#contact">📞 Contact</a></li>
+<li class="folder"><details><summary>📁 Business websites</summary><a href="#services">Restaurants</a><a href="#services">Shopping malls</a><a href="#services">Clothing stores</a><a href="#services">Salons and spas</a><a href="#services">Schools and coaching</a><a href="#services">Clinics and hospitals</a></details></li><li class="folder"><details><summary>📁 Demo projects</summary><a href="#portfolio">Restaurant demo</a><a href="#portfolio">Coaching demo</a><a href="#portfolio">Boutique demo</a></details></li>
+</ul>
+</nav>
+<div class="tabs"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Demos</a><a href="#feed">Posts</a><a href="#reviews">Reviews</a><a href="#process">Process</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+<div class="gyro" aria-hidden="true"><i></i><i></i><i></i></div><canvas id="globe" aria-hidden="true"></canvas><div class="floor" aria-hidden="true"></div>
+<div class="wrap">
+<div class="cube" aria-hidden="true"><b>C</b><b>W</b><b>S</b><b>★</b></div>
+<span class="badge">✦ 2027 Edition · Nalgonda ✦</span>
+<h1>Charan Web Studio</h1>
+<p>Websites that give your business a sharp, confident presence online. Designed and built in Nalgonda, Telangana.</p>
+<a class="btn gold" href="#contact">Start your project</a>
+<a class="btn" href="#portfolio">View demos</a>
+</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>Restaurants</span><span>Shopping malls</span><span>Clothing stores</span><span>Salons</span><span>Schools</span><span>Clinics</span><span>Restaurants</span><span>Shopping malls</span><span>Clothing stores</span><span>Salons</span><span>Schools</span><span>Clinics</span><span>Restaurants</span><span>Shopping malls</span><span>Clothing stores</span><span>Salons</span><span>Schools</span><span>Clinics</span><span>Restaurants</span><span>Shopping malls</span><span>Clothing stores</span><span>Salons</span><span>Schools</span><span>Clinics</span></div></div>
+
+<section id="about"><div class="wrap reveal">
+<h2>About the studio</h2>
+<img class="slot" data-slot="about" alt="Charan Web Studio" hidden>
+<p>Charan Web Studio (CWS) is a website development agency in Nalgonda. We help shops, institutes, professionals and startups explain what they do, look trustworthy on a phone and make it easy for customers to get in touch.</p>
+</div></section>
+
+<section id="services"><div class="wrap reveal">
+<h2>Services</h2>
+<div class="grid">
+<article class="card"><h3>Business websites</h3><p>Clear pages for your services, location and contact details.</p></article>
+<article class="card"><h3>Landing pages</h3><p>A focused single page for an offer, course or event.</p></article>
+<article class="card"><h3>Portfolio websites</h3><p>Show your work with a clean, personal design.</p></article>
+<article class="card"><h3>Online catalogues</h3><p>List products and take orders through WhatsApp.</p></article>
+<article class="card"><h3>Redesigns</h3><p>Refresh an old site so it reads well on mobile.</p></article>
+<article class="card"><h3>Care and updates</h3><p>Content changes and fixes after launch.</p></article>
+</div>
+<h3 style="margin:36px 0 16px;font-size:1.5rem">Websites for your business</h3>
+<div class="grid">
+<article class="card"><h3>Restaurants</h3><p>Menus, opening hours and table enquiries.</p></article>
+<article class="card"><h3>Shopping malls</h3><p>Store directory, offers and events.</p></article>
+<article class="card"><h3>Clothing stores</h3><p>Collections and WhatsApp ordering enquiries.</p></article>
+<article class="card"><h3>Salons and spas</h3><p>Services, price lists and appointment enquiries.</p></article>
+<article class="card"><h3>Schools and coaching</h3><p>Courses, timings and admission enquiries.</p></article>
+<article class="card"><h3>Clinics and hospitals</h3><p>Departments, doctor timings and appointment enquiries.</p></article>
+</div>
+</div></section>
+
+<section id="tech"><div class="wrap">
+<h2>Technology we use</h2>
+<div class="orbit"><div><span style="--i:0">HTML5</span><span style="--i:1">CSS3</span><span style="--i:2">JavaScript</span><span style="--i:3">Mobile first</span><span style="--i:4">SEO basics</span><span style="--i:5">3D motion</span></div></div>
+</div></section>
+
+<section id="portfolio"><div class="wrap reveal">
+<h2>Demo portfolio</h2>
+<div class="card" style="text-align:center;margin-bottom:28px;padding:36px 22px;border-color:var(--gold);background:radial-gradient(circle at 50% 0,#d4af3733,#000 70%)">
+<h3 style="font-size:1.6rem">Our Projects Coming Soon</h3>
+<p style="margin:0 auto 18px">Our website projects will be showcased here. Have an idea for your business? Let’s talk about it.</p>
+<a class="btn gold" href="#contact">Discuss your website</a>
+</div>
+<p style="margin-bottom:22px">These are concept demos that show possible styles. They are not real clients.</p>
+<div class="grid">
+<article class="card"><div class="shot" aria-hidden="true">Spice Courtyard<br><small>Menu and table booking</small></div><span class="tag">Demo project</span><h3>Restaurant website</h3><p>Menu highlights, opening hours and a booking enquiry.</p></article>
+<article class="card"><div class="shot" aria-hidden="true">Bright Path<br><small>Courses and admissions</small></div><span class="tag">Demo project</span><h3>Coaching institute</h3><p>Course list, batch timings and an admission form.</p></article>
+<article class="card"><div class="shot" aria-hidden="true">Aura Boutique<br><small>New collection</small></div><span class="tag">Demo project</span><h3>Boutique catalogue</h3><p>Product gallery with WhatsApp ordering.</p></article>
+</div>
+</div></section>
+
+<section id="mywork" hidden><div class="wrap">
+<h2>My websites</h2>
+<div class="grid" id="myGrid"></div>
+</div></section>
+
+<section id="feed"><div class="wrap">
+<h2>Latest posts</h2>
+<p id="feedMsg">Posts are coming soon.</p>
+<div id="admin" hidden>
+<form id="postForm"><label>Photo<input type="file" name="photo" accept="image/*" required></label><label>Caption<textarea name="caption" maxlength="500" required></textarea></label><button class="btn gold">Publish post</button></form>
+<h3 style="margin-top:24px">Waiting for approval</h3><div id="pending"></div>
+</div>
+<div class="grid" id="posts" style="margin-top:22px"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>Customer reviews</h2>
+<p id="reviewMsg">Customer reviews are coming soon.</p>
+<div class="grid" id="siteReviews" style="margin-top:18px"></div>
+<form id="reviewForm" hidden>
+<label>Your name<input name="name" maxlength="40" required></label>
+<label>Rating<select name="stars" required><option value="">Choose a rating</option><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label>
+<label>Your review<textarea name="text" maxlength="400" rows="3" required></textarea></label>
+<button class="btn gold">Send review</button>
+</form>
+</div></section>
+
+<section id="process"><div class="wrap reveal">
+<h2>How we work</h2>
+<ol>
+<li><h3>Discuss</h3><p>You tell us about your business, goals and budget.</p></li>
+<li><h3>Plan and design</h3><p>We agree the pages, content, price and timeline, then share a design.</p></li>
+<li><h3>Build and review</h3><p>We develop the site and you request changes.</p></li>
+<li><h3>Launch and support</h3><p>We publish it and explain how updates work.</p></li>
+</ol>
+</div></section>
+
+<section id="why"><div class="wrap reveal">
+<h2>Why choose us</h2>
+<div class="grid">
+<article class="card"><h3>Mobile first</h3><p>Every page is designed for phone screens before desktops.</p></article>
+<article class="card"><h3>Plain communication</h3><p>Scope and costs are discussed before work begins.</p></article>
+<article class="card"><h3>Lightweight builds</h3><p>Lean code that avoids unnecessary extras.</p></article>
+<article class="card"><h3>Based in Nalgonda</h3><p>A local studio you can talk to about your project.</p></article>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+<h2>Contact us</h2>
+<p><span class="loc">Nalgonda, Telangana, India</span><br>Phone: <span id="c-phone">Please enable JavaScript</span><br>Email: <span id="c-email" style="overflow-wrap:anywhere">Please enable JavaScript</span></p>
+<form id="form">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Service<select name="service"><option>Business website</option><option>Landing page</option><option>Portfolio website</option><option>Online catalogue</option><option>Redesign</option><option>Care and updates</option><option>Website: Restaurants</option><option>Website: Shopping malls</option><option>Website: Clothing stores</option><option>Website: Salons and spas</option><option>Website: Schools and coaching</option><option>Website: Clinics and hospitals</option><option>Website: Other business</option></select></label>
+<label>About your project<textarea name="message" rows="4" required></textarea></label>
+<button class="btn gold" type="submit">Send on WhatsApp</button>
+<p id="status" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p class="logo">CWS</p>
+<p>Charan Web Studio, <span class="loc">Nalgonda, Telangana, India</span></p>
+<button class="btn" id="login" hidden>Owner login</button>
+<form id="loginForm" hidden style="margin:12px auto"><label>Email<input name="email" type="email" required></label><label>Password<input name="pass" type="password" required></label><button class="btn gold">Log in</button></form>
+<p>&copy; <span id="year">2027</span> Charan Web Studio</p>
+</div></footer>
+
+<dialog id="info" aria-labelledby="infoTitle">
+<h3 id="infoTitle"></h3><p id="infoText"></p><ul id="infoList"></ul>
+<button class="btn gold" type="button" id="infoAsk">Enquire now</button>
+<button class="btn" type="button" id="infoClose">Close</button>
+</dialog>
+
+<a class="btn wa" id="wa" href="#contact">WhatsApp enquiry</a>
+
+<script>
+// ===== ADD YOUR WEBSITES HERE =====
+// For each live website add: { name: "", about: "", link: "" },
+const MY_PROJECTS = [
+];
+
+// ===== EDIT YOUR CONTACT DETAILS HERE =====
+// Leave a value empty ("") to show it as not available.
+const CONTACT = {
+  email: "annimallashivacharanannimalla@gmail.com",
+  phone: "+91 9908383526",
+  whatsapp: "+91 9908383526",
+  location: "Nalgonda, Telangana, India"
+};
+// ==========================================
+const WHATSAPP = CONTACT.whatsapp.replace(/\D/g, '');
+
+const ready = /^\d{11,15}$/.test(WHATSAPP);
+const $ = id => document.getElementById(id);
+const links = $('links'), menu = $('menu');
+function setMenu(open){
+  links.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', open);
+  menu.textContent = open ? 'Close' : 'Menu';
+}
+menu.onclick = () => setMenu(!links.classList.contains('open'));
+links.onclick = e => { if (e.target.tagName === 'A') setMenu(false); };
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); menu.focus(); }
+});
+
+function show(id, value, href){
+  const box = $(id);
+  if (!value || /XXX|example\.com/i.test(value)) { box.textContent = 'Not available yet'; return; }
+  const a = document.createElement('a');
+  a.href = href; a.textContent = value;
+  box.replaceChildren(a);
+}
+show('c-email', CONTACT.email, 'mailto:' + CONTACT.email);
+show('c-phone', CONTACT.phone, 'tel:' + CONTACT.phone.replace(/[^\d+]/g, ''));
+document.querySelectorAll('.loc').forEach(el => el.textContent = CONTACT.location);
+
+if (ready) {
+  $('wa').href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hello CWS, I would like a website.');
+} else {
+  $('wa').hidden = true;
+  const send = document.querySelector('#form button');
+  send.disabled = true;
+  send.style.opacity = .5;
+  send.textContent = 'WhatsApp not available yet';
+}
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  if (!ready) { $('status').textContent = 'WhatsApp number is not added yet. Please check back soon.'; return; }
+  const d = new FormData(e.target);
+  const text = `Hello CWS, I am ${d.get('name')}. Service: ${d.get('service')}. ${d.get('message')}`;
+  location.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+};
+
+// Show your own websites (section stays hidden while the list is empty)
+MY_PROJECTS.forEach(p => {
+  const card = document.createElement('article');
+  card.className = 'card';
+  const h = document.createElement('h3'), d = document.createElement('p'), a = document.createElement('a');
+  h.textContent = p.name;
+  d.textContent = p.about;
+  a.textContent = 'View website';
+  a.className = 'btn';
+  a.href = p.link; a.target = '_blank'; a.rel = 'noopener';
+  card.append(h, d, a);
+  $('myGrid').append(card);
+});
+$('mywork').hidden = MY_PROJECTS.length === 0;
+
+// 3D tilt on cards (mouse or touch)
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.card').forEach(card => {
+    const tilt = e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5;
+      const y = (e.clientY - r.top) / r.height - .5;
+      card.style.transform = `perspective(700px) rotateX(${-y * 12}deg) rotateY(${x * 12}deg)`;
+    };
+    const reset = () => card.style.transform = '';
+    card.addEventListener('pointermove', tilt);
+    card.addEventListener('pointerdown', tilt);
+    ['pointerleave','pointerup','pointercancel'].forEach(n => card.addEventListener(n, reset));
+  });
+}
+
+// Highlight the current section in the top tabs
+window.addEventListener('scroll', () => {
+  let current = 'home';
+  document.querySelectorAll('main section').forEach(sec => {
+    if (sec.getBoundingClientRect().top < 200) current = sec.id;
+  });
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('active', a.hash === '#' + current));
+}, {passive: true});
+
+$('year').textContent = Math.max(2027, new Date().getFullYear());
+
+const items = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) { x.target.classList.add('show'); io.unobserve(x.target); }
+  }), {threshold: 0.05});
+  items.forEach(el => io.observe(el));
+} else items.forEach(el => el.classList.add('show'));
+</script>
+<script type="module">
+// ===== PASTE YOUR FIREBASE CONFIG HERE =====
+const firebaseConfig = {
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  appId: ""
+};
+// ===========================================
+const $ = id => document.getElementById(id);
+const make = (tag, text = '', cls = '') => {
+  const e = document.createElement(tag);
+  e.textContent = text; e.className = cls; return e;
+};
+// Until Firebase is connected, reviews come to you on WhatsApp.
+// Add only real reviews that customers allowed you to publish:
+// { name: "", stars: 5, text: "" },
+const MY_REVIEWS = [
+];
+if (!firebaseConfig.apiKey) {
+  if (MY_REVIEWS.length) {
+    const total = MY_REVIEWS.reduce((t, r) => t + r.stars, 0);
+    $('reviewMsg').textContent = `★ ${(total / MY_REVIEWS.length).toFixed(1)} from ${MY_REVIEWS.length} review(s)`;
+    MY_REVIEWS.forEach(r => {
+      const card = make('article', '', 'post');
+      card.append(make('h3', '★'.repeat(r.stars)), make('p', r.text), make('p', '— ' + r.name));
+      $('siteReviews').append(card);
+    });
+  } else $('reviewMsg').textContent = 'Worked with us? Rate us and share your comment.';
+  const form = $('reviewForm');
+  form.hidden = false;
+  form.querySelector('button').textContent = 'Send review on WhatsApp';
+  form.onsubmit = e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const text = `Review for Charan Web Studio\nName: ${d.get('name')}\nRating: ${d.get('stars')}/5\nComment: ${d.get('text')}`;
+    location.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+  };
+}
+if (firebaseConfig.apiKey) start().catch(() => $('feedMsg').textContent = 'Posts could not load. Please try again later.');
+
+async function start() {
+  const base = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-';
+  const [A, F, U] = await Promise.all(['app', 'firestore', 'auth'].map(n => import(base + n + '.js')));
+  const app = A.initializeApp(firebaseConfig);
+  const db = F.getFirestore(app), auth = U.getAuth(app);
+  let owner = false;
+
+  const button = (text, action) => {
+    const b = make('button', text, 'btn');
+    b.type = 'button';
+    b.onclick = async () => {
+      try { await action(); await load(); } catch { alert('That did not work. Check that you are logged in as the owner.'); }
+    };
+    return b;
+  };
+
+  async function load() {
+    const list = F.collection(db, 'reviews');
+    const [posts, reviews] = await Promise.all([
+      F.getDocs(F.query(F.collection(db, 'posts'), F.orderBy('time', 'desc'), F.limit(12))),
+      F.getDocs(owner ? list : F.query(list, F.where('approved', '==', true)))
+    ]);
+    $('siteReviews').replaceChildren();
+    const site = reviews.docs.filter(r => r.data().postId === 'site' && r.data().approved);
+    const total = site.reduce((t, r) => t + r.data().stars, 0);
+    $('reviewMsg').textContent = site.length ? `★ ${(total / site.length).toFixed(1)} from ${site.length} review(s)` : 'No reviews yet. Be the first.';
+    site.forEach(r => {
+      const x = r.data(), card = make('article', '', 'post');
+      card.append(make('h3', '★'.repeat(x.stars)), make('p', x.text), make('p', '— ' + x.name));
+      if (owner) card.append(button('Delete', () => F.deleteDoc(r.ref)));
+      $('siteReviews').append(card);
+    });
+
+    const photos = await F.getDocs(F.collection(db, 'photos'));
+    photos.forEach(p => {
+      const el = slots[p.id];
+      if (!el) return;
+      if (el.tagName === 'IMG') { el.src = p.data().image; el.hidden = false; }
+      else el.style.backgroundImage = `url(${p.data().image})`;
+    });
+
+    $('posts').replaceChildren();
+    $('pending').replaceChildren();
+    $('feedMsg').textContent = posts.empty ? 'No posts yet.' : '';
+
+    reviews.forEach(r => {
+      const x = r.data();
+      if (x.approved) return;
+      const row = make('div', `${x.name} (${x.stars}★): ${x.text}`, 'item');
+      row.append(button('Approve', () => F.updateDoc(r.ref, { approved: true })), button('Delete', () => F.deleteDoc(r.ref)));
+      $('pending').append(row);
+    });
+
+    posts.forEach(p => {
+      const post = make('article', '', 'post');
+      const img = make('img');
+      img.src = p.data().image; img.alt = p.data().caption; img.loading = 'lazy';
+      const mine = reviews.docs.filter(r => r.data().postId === p.id && r.data().approved);
+      const avg = mine.reduce((t, r) => t + r.data().stars, 0) / mine.length;
+      post.append(img, make('p', p.data().caption), make('h3', mine.length ? `★ ${avg.toFixed(1)} (${mine.length})` : 'No ratings yet'));
+      mine.forEach(r => {
+        const row = make('div', `${r.data().name} (${r.data().stars}★): ${r.data().text}`, 'item');
+        if (owner) row.append(button('Delete', () => F.deleteDoc(r.ref)));
+        post.append(row);
+      });
+      const form = make('form');
+      form.innerHTML = '<input name="name" placeholder="Your name" aria-label="Your name" maxlength="40" required><select name="stars" aria-label="Rating" required><option value="">Choose a rating</option><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select><textarea name="text" placeholder="Your comment" aria-label="Your comment" maxlength="400" required></textarea><button class="btn">Send comment</button>';
+      form.onsubmit = async e => {
+        e.preventDefault();
+        const d = new FormData(form), send = form.querySelector('button');
+        send.disabled = true;
+        try {
+          await F.addDoc(list, { postId: p.id, name: d.get('name'), stars: Number(d.get('stars')), text: d.get('text'), approved: false, time: F.serverTimestamp() });
+          form.replaceChildren(make('p', 'Thank you. Your comment will appear after approval.'));
+        } catch {
+          send.disabled = false; alert('Comment was not sent. Please try again.');
+        }
+      };
+      post.append(form);
+      if (owner) post.append(button('Delete post', async () => {
+        await F.deleteDoc(p.ref);
+        for (const r of reviews.docs.filter(r => r.data().postId === p.id)) await F.deleteDoc(r.ref);
+      }));
+      $('posts').append(post);
+    });
+  }
+
+  // Changeable photos: About section and the three demo cards
+  const slots = { about: document.querySelector('[data-slot=about]') };
+  document.querySelectorAll('.shot').forEach((el, i) => slots['demo' + (i + 1)] = el);
+  const changers = Object.entries(slots).map(([id, el]) => {
+    const label = make('label', 'Change ' + (id === 'about' ? 'About photo' : 'demo photo ' + id.slice(4)), 'item');
+    const input = make('input');
+    input.type = 'file'; input.accept = 'image/*';
+    input.onchange = async () => {
+      try {
+        await F.setDoc(F.doc(db, 'photos', id), { image: await shrink(input.files[0]) });
+        await load(); alert('Photo updated.');
+      } catch { alert('Photo was not updated. Check your login and rules.'); }
+      input.value = '';
+    };
+    label.append(input);
+    label.hidden = true;
+    el.after(label);
+    return label;
+  });
+
+  $('reviewForm').hidden = false;
+  $('reviewForm').onsubmit = async e => {
+    e.preventDefault();
+    const form = e.target, d = new FormData(form), send = form.querySelector('button');
+    send.disabled = true;
+    try {
+      await F.addDoc(F.collection(db, 'reviews'), { postId: 'site', name: d.get('name'), stars: Number(d.get('stars')), text: d.get('text'), approved: false, time: F.serverTimestamp() });
+      form.reset(); alert('Thank you. Your review will appear after approval.');
+    } catch { alert('Review was not sent. Please try again.'); }
+    send.disabled = false;
+  };
+
+  // Shrinks a phone photo so it fits in the free database
+  async function shrink(file) {
+    const pic = await createImageBitmap(file);
+    const c = document.createElement('canvas');
+    let size = 1000, out;
+    do {
+      const k = Math.min(1, size / Math.max(pic.width, pic.height));
+      c.width = pic.width * k; c.height = pic.height * k;
+      c.getContext('2d').drawImage(pic, 0, 0, c.width, c.height);
+      out = c.toDataURL('image/jpeg', .7);
+      size *= .8;
+    } while (out.length > 500000);
+    return out;
+  }
+
+  $('postForm').onsubmit = async e => {
+    e.preventDefault();
+    const form = e.target, send = form.querySelector('button');
+    send.disabled = true;
+    try {
+      await F.addDoc(F.collection(db, 'posts'), { image: await shrink(form.photo.files[0]), caption: form.caption.value, time: F.serverTimestamp() });
+      form.reset(); await load();
+    } catch { alert('Post was not published. Try a JPG photo and check your login.'); }
+    send.disabled = false;
+  };
+
+  $('login').hidden = false;
+  $('login').onclick = () => owner ? U.signOut(auth) : ($('loginForm').hidden = !$('loginForm').hidden);
+  $('loginForm').onsubmit = async e => {
+    e.preventDefault();
+    try {
+      await U.signInWithEmailAndPassword(auth, e.target.email.value, e.target.pass.value);
+      e.target.reset(); location.hash = 'feed';
+    } catch { alert('Login failed. Check your email and password.'); }
+  };
+  U.onAuthStateChanged(auth, async user => {
+    owner = !!user;
+    $('admin').hidden = !owner;
+    changers.forEach(c => c.hidden = !owner);
+    $('login').textContent = owner ? 'Log out' : 'Owner login';
+    $('loginForm').hidden = true;
+    await load().catch(() => $('feedMsg').textContent = 'Posts could not load. Please try again later.');
+  });
+}
+</script>
+<script>
+// Service details: edit the wording here. Format: "Card title": ["Introduction", "Point; Point; Point"]
+const DETAILS = {
+  "Business websites": ["A complete home for your business online, so customers can learn about you and get in touch.", "Home, About and Services pages; Location and contact details; WhatsApp enquiry button; Mobile-friendly layout"],
+  "Landing pages": ["One focused page that explains a single offer and asks visitors to act.", "Clear headline and offer; Key benefits; Enquiry form or WhatsApp button; Suited to events, courses and launches"],
+  "Portfolio websites": ["A personal showcase for your work and skills.", "Project gallery; About you section; Skills and services; Contact options"],
+  "Online catalogues": ["Show your products so customers can choose and ask to order.", "Product photos and descriptions; Categories; Prices if you want them; Order enquiries on WhatsApp"],
+  "Redesigns": ["Give your existing website a cleaner and easier experience.", "Review of current pages; Fresh layout; Better mobile reading; Updated content"],
+  "Care and updates": ["Help with keeping your website current after launch.", "Text and photo changes; New sections; Fixing problems; Scope agreed in advance"],
+  "Restaurants": ["Help diners see your food and plan a visit.", "Menu with photos; Opening hours; Table enquiries on WhatsApp; Location details"],
+  "Shopping malls": ["Guide visitors to stores, offers and events.", "Store directory; Offers and events; Floor information; Timings and location"],
+  "Clothing stores": ["Present your collections in an attractive way.", "Collection gallery; New arrivals; Size details; WhatsApp order enquiries"],
+  "Salons and spas": ["Let customers explore services before they visit.", "Service list; Price list; Photo gallery; Appointment enquiries"],
+  "Schools and coaching": ["Give parents and students the facts they need.", "Courses and batches; Timings; Admission enquiries; Notices"],
+  "Clinics and hospitals": ["Help patients find the right information quickly.", "Departments; Doctor timings; Appointment enquiries; Emergency contact details"]
+};
+const box = document.getElementById('info'), choice = document.querySelector('#form select');
+let picked = '';
+document.querySelectorAll('#services .card').forEach(card => {
+  const name = card.querySelector('h3').textContent, info = DETAILS[name];
+  if (!info) return;
+  const more = document.createElement('button');
+  more.type = 'button'; more.className = 'more'; more.textContent = 'View details →';
+  card.append(more);
+  card.onclick = () => {
+    picked = name;
+    document.getElementById('infoTitle').textContent = name;
+    document.getElementById('infoText').textContent = info[0];
+    document.getElementById('infoList').replaceChildren(...info[1].split('; ').map(t => {
+      const li = document.createElement('li'); li.textContent = t; return li;
+    }));
+    box.showModal();
+  };
+});
+document.getElementById('infoClose').onclick = () => box.close();
+box.addEventListener('click', e => { if (e.target === box) box.close(); });
+document.getElementById('infoAsk').onclick = () => {
+  const option = [...choice.options].find(o => o.text.replace(/s$/, '') === picked.replace(/s$/, '') || o.text === 'Website: ' + picked);
+  if (option) choice.value = option.value;
+  box.close();
+  document.getElementById('contact').scrollIntoView();
+};
+</script>
+<script>
+// Rotating 3D globe of gold dots behind the title
+(() => {
+  const c = document.getElementById('globe'), x = c.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dots = Array.from({length: 220}, (_, i) => {
+    const y = 1 - 2 * (i + .5) / 220, r = Math.sqrt(1 - y * y), a = i * 2.39996;
+    return [Math.cos(a) * r, y, Math.sin(a) * r];
+  });
+  let seen = true;
+  new IntersectionObserver(e => seen = e[0].isIntersecting).observe(c);
+  function draw(t) {
+    if (seen) {
+      const w = c.width = c.clientWidth, h = c.height = c.clientHeight;
+      const size = Math.min(w, h) * .48, cos = Math.cos(t / 6000), sin = Math.sin(t / 6000);
+      for (const [px, py, pz] of dots) {
+        const X = px * cos - pz * sin, Z = px * sin + pz * cos, k = 3 / (3 - Z);
+        x.fillStyle = `rgba(255,220,120,${.2 + (Z + 1) * .3})`;
+        x.beginPath();
+        x.arc(w / 2 + X * size * k, h / 2 + py * size * k, 1.4 * k, 0, 7);
+        x.fill();
+      }
+    }
+    if (!still) requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
